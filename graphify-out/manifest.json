@@ -1,0 +1,1832 @@
+{
+  ".claude-plugin/marketplace.json": {
+    "mtime": 1796958529.6378844,
+    "seen": 1796958606.520715,
+    "ast_hash": "361135b94812f70f015f717bd9c94d69",
+    "semantic_hash": ""
+  },
+  ".claude-plugin/plugin.json": {
+    "mtime": 1796958529.6388366,
+    "seen": 1796958606.520725,
+    "ast_hash": "df4efd9399b96c9dcc37b7bc9f8054bf",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/bug-report.yml": {
+    "mtime": 1796958529.6388798,
+    "seen": 1796958606.5207283,
+    "ast_hash": "d0f128b2c01095db9a4094e9cb7b25f2",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/config.yml": {
+    "mtime": 1796958529.6389093,
+    "seen": 1796958606.5207303,
+    "ast_hash": "68c8e3b68ac02ea7f6a7ac1427b76a70",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/feature-request.yml": {
+    "mtime": 1796958529.6389093,
+    "seen": 1796958606.5207324,
+    "ast_hash": "213ef7e8da343b716e21cfe2e87f4640",
+    "semantic_hash": ""
+  },
+  ".github/dependabot.yml": {
+    "mtime": 1796958529.6389093,
+    "seen": 1796958606.5207338,
+    "ast_hash": "eb78e1a29bf986719c9bfc2309d4121c",
+    "semantic_hash": ""
+  },
+  ".github/workflows/cdp-url-guard.yml": {
+    "mtime": 1796958529.6389093,
+    "seen": 1796958606.5207357,
+    "ast_hash": "56407feb88a6c33cfefcf73389277bed",
+    "semantic_hash": ""
+  },
+  ".github/workflows/release.yml": {
+    "mtime": 1796958529.6390169,
+    "seen": 1796958606.5207372,
+    "ast_hash": "daccf9775f90d29e39263903aae318b3",
+    "semantic_hash": ""
+  },
+  ".github/workflows/tests.yml": {
+    "mtime": 1796958529.6390169,
+    "seen": 1796958606.520739,
+    "ast_hash": "d38edcd3db49e1a91223512a6110a9a1",
+    "semantic_hash": ""
+  },
+  "agent-workspace/agent_helpers.py": {
+    "mtime": 1796958529.6390169,
+    "seen": 1796958606.5207403,
+    "ast_hash": "55fb03e7d39e150270580a4d816b58b8",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/browser-use-cloud/cleanup-zombies.py": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.520742,
+    "ast_hash": "7770c35bd673aca50d4cc3badeb5ea7b",
+    "semantic_hash": ""
+  },
+  "browser-harness": {
+    "mtime": 1796958529.6607513,
+    "seen": 1796958606.5207436,
+    "ast_hash": "a4f8cd6650dbfd9e2a072721380dc793",
+    "semantic_hash": ""
+  },
+  "pyproject.toml": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.520745,
+    "ast_hash": "c2cfa291835840742aa923b2034ac78c",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/__init__.py": {
+    "mtime": 1796958529.6680071,
+    "seen": 1796958606.5207462,
+    "ast_hash": "0297ac0343fd89d991bf1fdfb78bbcfe",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/_ipc.py": {
+    "mtime": 1796958529.6680071,
+    "seen": 1796958606.5207477,
+    "ast_hash": "0d28ead94c7bf178b56ef8e2a4f3cb6a",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/admin.py": {
+    "mtime": 1796958529.6680071,
+    "seen": 1796958606.5207489,
+    "ast_hash": "e1fe0d866f0f72253d4602f312431e70",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/auth.py": {
+    "mtime": 1796958529.6680071,
+    "seen": 1796958606.52075,
+    "ast_hash": "ad3689402e0eed370ec1f2c848027ec8",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/cdp_urls.py": {
+    "mtime": 1796958529.6680071,
+    "seen": 1796958606.5207517,
+    "ast_hash": "d9e06874f2056a2e57db1bc91cabbc08",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/daemon.py": {
+    "mtime": 1796958529.6680071,
+    "seen": 1796958606.5207531,
+    "ast_hash": "bc104dede03f105ed753f59382861eac",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/helpers.py": {
+    "mtime": 1796958529.6680071,
+    "seen": 1796958606.5207543,
+    "ast_hash": "6e23551bb658e6abc37fb12545a740eb",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/macos.py": {
+    "mtime": 1796958529.6680071,
+    "seen": 1796958606.5207558,
+    "ast_hash": "b9d125da6ecf5782dcc4aa89fb959462",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/mcp_cli.py": {
+    "mtime": 1796958529.6680071,
+    "seen": 1796958606.5207567,
+    "ast_hash": "c2f498fd47cdf34c89f45813f5fa4759",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/naming.py": {
+    "mtime": 1796958529.6680071,
+    "seen": 1796958606.5207584,
+    "ast_hash": "c364a131388c61f76da6c0fe177ed848",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/paths.py": {
+    "mtime": 1796958529.6680071,
+    "seen": 1796958606.5207593,
+    "ast_hash": "9f2bed3a9e2b54b556652da0a3ecae19",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/recorder.py": {
+    "mtime": 1796958529.6680071,
+    "seen": 1796958606.5207603,
+    "ast_hash": "198e0a05882d47a610942fbf282d8b26",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/report.py": {
+    "mtime": 1796958529.6680071,
+    "seen": 1796958606.520761,
+    "ast_hash": "e7c0ed6cde546847eef5f84d9b9e2583",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/run.py": {
+    "mtime": 1796958529.6680071,
+    "seen": 1796958606.5207627,
+    "ast_hash": "79896f659b6602e706fa052a44e1d023",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/telemetry.py": {
+    "mtime": 1796958529.6680071,
+    "seen": 1796958606.5207639,
+    "ast_hash": "4caa6cac58beeef56a3adfab8a93daf1",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/video.py": {
+    "mtime": 1796958529.6687856,
+    "seen": 1796958606.5207655,
+    "ast_hash": "d19f509ff9541a1262122db1938fd441",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/video_render.py": {
+    "mtime": 1796958529.6687856,
+    "seen": 1796958606.5207667,
+    "ast_hash": "038135f5cf2bd3e53396b6e1f3809be3",
+    "semantic_hash": ""
+  },
+  "src/mcp_server.py": {
+    "mtime": 1796958529.6687856,
+    "seen": 1796958606.5207684,
+    "ast_hash": "b7c5da893ad4ada4f4c5b36c966e6910",
+    "semantic_hash": ""
+  },
+  "tests/__init__.py": {
+    "mtime": 1796958529.6687856,
+    "seen": 1796958606.52077,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "tests/conftest.py": {
+    "mtime": 1796958529.6694708,
+    "seen": 1796958606.5207713,
+    "ast_hash": "4493e08b173eddb6d47b3f5759bbfb26",
+    "semantic_hash": ""
+  },
+  "tests/integration/__init__.py": {
+    "mtime": 1796958529.6694708,
+    "seen": 1796958606.5207734,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "tests/integration/multi_agent_bench.py": {
+    "mtime": 1796958529.6695068,
+    "seen": 1796958606.5207748,
+    "ast_hash": "c67c7e63b28f4828b489189e6b405f03",
+    "semantic_hash": ""
+  },
+  "tests/integration/test_cdp_deny_live.py": {
+    "mtime": 1796958529.6695068,
+    "seen": 1796958606.5207763,
+    "ast_hash": "219be71bd4d56fb14ba9e8f84c1f15c4",
+    "semantic_hash": ""
+  },
+  "tests/integration/test_js.py": {
+    "mtime": 1796958529.6695068,
+    "seen": 1796958606.5207772,
+    "ast_hash": "b9942c8a48613182331b9b791c5a2e43",
+    "semantic_hash": ""
+  },
+  "tests/integration/test_network_idle.py": {
+    "mtime": 1796958529.6695068,
+    "seen": 1796958606.5207787,
+    "ast_hash": "5ff6b4ca3e9e3bbe3bb71e7ac7b92735",
+    "semantic_hash": ""
+  },
+  "tests/integration/test_reattach.py": {
+    "mtime": 1796958529.6695068,
+    "seen": 1796958606.52078,
+    "ast_hash": "4424804a06cd9c6e8820ee6446a9912c",
+    "semantic_hash": ""
+  },
+  "tests/integration/test_solve_captcha.py": {
+    "mtime": 1796958529.6695068,
+    "seen": 1796958606.520781,
+    "ast_hash": "4d6798a7ad4ac2cace69fdc20145d4ed",
+    "semantic_hash": ""
+  },
+  "tests/unit/__init__.py": {
+    "mtime": 1796958529.6695068,
+    "seen": 1796958606.5207827,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_admin.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.520784,
+    "ast_hash": "aa1ff06282f59b349f02556f70413fdf",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_auth.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.5207853,
+    "ast_hash": "55b970cd81ab12a40afda68ed99d7686",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_brave_origin.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.5207937,
+    "ast_hash": "b73e8c8ea4dca2dcc64a4320a9d915af",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_captcha.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.5207953,
+    "ast_hash": "8ba48641359a6c45c522ce3a7490cfd9",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_cdp_url_guard.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.5207963,
+    "ast_hash": "b39bbd087f6454fdc3246756e74a5911",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_daemon.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.520798,
+    "ast_hash": "3a44b62f37b9381d9d9c7253b389953a",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_helpers.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.5207992,
+    "ast_hash": "a0e43aee7f339d21c991109dc61c7927",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_ipc.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.5208008,
+    "ast_hash": "48681a2fe071b035eafdf38ac3d33af1",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_macos.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.520802,
+    "ast_hash": "ed18868dd685af29d18435aa723c77c8",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_mcp_cli.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.5208037,
+    "ast_hash": "5d1629ac285eebbdf4a99eb3b8aa3c2b",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_mcp_server.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.520805,
+    "ast_hash": "b91c2a4410f19e35ef983535dbc96bc3",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_recorder.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.520806,
+    "ast_hash": "8e5a2b31710d44bfba1704e5fb3960b0",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_report.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.5208075,
+    "ast_hash": "dabd17498b88a67ed0db0a320909aed8",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_run.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.5208087,
+    "ast_hash": "0b8b37f02692a2592503feae2f3afeec",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_skill.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.5208106,
+    "ast_hash": "3d34f6c87ae5778e2c50345b32385fc1",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_telemetry.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.5208116,
+    "ast_hash": "5f2adc6d7a82772f7c046a50d7402707",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_video_render.py": {
+    "mtime": 1796958529.6697214,
+    "seen": 1796958606.5208125,
+    "ast_hash": "156256222c0b5775f84c95fba1f08413",
+    "semantic_hash": ""
+  },
+  "tools/cdp-url-guard/check.py": {
+    "mtime": 1796958529.6706033,
+    "seen": 1796958606.5208142,
+    "ast_hash": "61b7a04d5453591792e5802370763420",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1796958529.6390169,
+    "seen": 1796958606.5208151,
+    "ast_hash": "615215f106c1174ebf0bbaf92a01643c",
+    "semantic_hash": ""
+  },
+  "CHANGELOG.md": {
+    "mtime": 1796958529.6390169,
+    "seen": 1796958606.5208163,
+    "ast_hash": "1d71eaf7342de9ff48e61e1ed7acbef8",
+    "semantic_hash": ""
+  },
+  "CONTRIBUTING.md": {
+    "mtime": 1796958529.6390169,
+    "seen": 1796958606.5208178,
+    "ast_hash": "75c58c035702fbe3dd50fe583f25e9c2",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796958529.6390169,
+    "seen": 1796958606.520819,
+    "ast_hash": "a4593759f071968761bf04080cc89e96",
+    "semantic_hash": ""
+  },
+  "SKILL.md": {
+    "mtime": 1796958529.6390169,
+    "seen": 1796958606.5208201,
+    "ast_hash": "9b95cc5671c7bc64ab11fa407d9d1789",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/BOSS-zhipin/chat.md": {
+    "mtime": 1796958529.6393483,
+    "seen": 1796958606.5208216,
+    "ast_hash": "a0dc33e23e1646baefd70440c039676f",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/BOSS-zhipin/job-search.md": {
+    "mtime": 1796958529.6394153,
+    "seen": 1796958606.5208228,
+    "ast_hash": "34d80fa6bc0eef3b46c0930a25a6ef19",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/BOSS-zhipin/navigation.md": {
+    "mtime": 1796958529.6394153,
+    "seen": 1796958606.520824,
+    "ast_hash": "8924cc2d846c60125c51e4172521e235",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/admin/microsoft-365.md": {
+    "mtime": 1796958529.6394153,
+    "seen": 1796958606.5208251,
+    "ast_hash": "c31af15c0b75c41e69af203f0cae97c5",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/agentlist/discovery.md": {
+    "mtime": 1796958529.6394153,
+    "seen": 1796958606.5208266,
+    "ast_hash": "bfbf1296e02793cd86fc4e5a7d8f6514",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/alaska/checkout.md": {
+    "mtime": 1796958529.6394153,
+    "seen": 1796958606.5208275,
+    "ast_hash": "a1755281a61541422797873a6fc7a27c",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/ap/namecheap.md": {
+    "mtime": 1796958529.6394153,
+    "seen": 1796958606.5208292,
+    "ast_hash": "4996f205fb628d9ac1a9605ecb6cd8c8",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/apollo/search-and-lists.md": {
+    "mtime": 1796958529.6394153,
+    "seen": 1796958606.5208304,
+    "ast_hash": "cdec46e3b2ce029e91fd02decdb8f2c5",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/app/apollo.md": {
+    "mtime": 1796958529.6394153,
+    "seen": 1796958606.5208316,
+    "ast_hash": "6a58628444ecd542a8123441e3f0aa12",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/app/smartlead.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.5208325,
+    "ast_hash": "0e3c1871a70575203e221913d7d3e83c",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/archive-org/scraping.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.520842,
+    "ast_hash": "a0d9548cf6d7b6ef2ee3da9b2e6aa990",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/art-institute-chicago/scraping.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.5208437,
+    "ast_hash": "7fa75496af578601c53f2f0f109655af",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/articulate-rise/code-blocks.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.5208454,
+    "ast_hash": "d283fa6b5b2bd5d85ecf4ba4bf201d18",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/atlas/overview.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.5208464,
+    "ast_hash": "7efff522c144ff162492eefa967d41e8",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/aviationweather/scraping.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.5208476,
+    "ast_hash": "96f8fd40974b05e361bd715f27382984",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/bank-of-canada/scraping.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.520849,
+    "ast_hash": "b91dae0175f5c2d1edd244f9671ce977",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/bbb/scraping.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.5208502,
+    "ast_hash": "062bbea5d8b08d2da0974ac808706a4d",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/bible-api/scraping.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.5208516,
+    "ast_hash": "959b550abd6bc34d6f482c9287d3d6cd",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/bigbang-hr/checkout.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.5208533,
+    "ast_hash": "6f3c446c8176b2a968c3cbe284a51c8d",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/bilbasen/search.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.5208545,
+    "ast_hash": "7fbaca7d2a141932262b0cb6b8f17d70",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/bilibili/navigation.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.520856,
+    "ast_hash": "67d3120cce36f909fc9c57b741a7c510",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/bluesky/scraping.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.520857,
+    "ast_hash": "4bb2b0b47c3bb9459f7e78f32f4b1b7e",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/booking-com/scraping.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.52086,
+    "ast_hash": "9e1f9f38d8f41b77156bf856ce483702",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/booking/frontier-checkout.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.5208611,
+    "ast_hash": "5f18ebb605fd75426d56a26693a31a13",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/browser-use-cloud/cloud.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208628,
+    "ast_hash": "82fd1385a193f9b678fa6a75c5bffae0",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/camara-deputados/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.520864,
+    "ast_hash": "247d183f54a41c5a80996088e94367dd",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/capterra/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208652,
+    "ast_hash": "e22f266fbdf911c08a17409119232865",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/carbon-intensity/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208669,
+    "ast_hash": "c272de6cf8befd08a760a66bb1a79baf",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/census-geocoder/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208678,
+    "ast_hash": "efcb3037b3b4f01d25b4949fb7875b35",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/centilebrain/generate-estimates.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.520869,
+    "ast_hash": "b5c461bc432ae43b2e7c4870b2b43fdd",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/cisa-kev/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208707,
+    "ast_hash": "3602dc4f10bbf34a0f335473a349a8fb",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/cleveland-museum/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208716,
+    "ast_hash": "ab9f48983769ae69d45abab975abb664",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/clinicaltrials-gov/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.520873,
+    "ast_hash": "dc5506de70ba4dbf213892a7c73ac0ec",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/coingecko/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.520874,
+    "ast_hash": "92f99666c38ce3552aae430bf90b1acc",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/coinmarketcap/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208752,
+    "ast_hash": "29c55116ab45a4aede967beed6cba0ec",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/costco/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.520877,
+    "ast_hash": "984befa9c77161192ef27ff19d041fe8",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/cpsc-recalls/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.520878,
+    "ast_hash": "1793e9b66fba9a2d7e8b5c6b2ce9d49b",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/craigslist/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208793,
+    "ast_hash": "e04ae9b02d09adde2a339cc17be1c573",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/crates-io/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208807,
+    "ast_hash": "d46a700d4316ecbca5235573812f38b7",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/ctrip/hotels.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208821,
+    "ast_hash": "1432684ec86369cbc4934bd1de3cc1d9",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/dashboard/stripe.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208838,
+    "ast_hash": "976cef97882eda7e6a9316d9c910bd4c",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/data-gov-my/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208855,
+    "ast_hash": "eb265dd3c9bad77fb3dc186e9870d846",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/data-gov-sg/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208871,
+    "ast_hash": "d9526511ec774bdf9209c853fe0fbebc",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/defillama/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208886,
+    "ast_hash": "9434b4ca3d8bda4eb9aa1e2fb21e4393",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/dev-to/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.52089,
+    "ast_hash": "36b421d6f36eefe111137d7f5cab5545",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/dexscreener/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208914,
+    "ast_hash": "0e443fff8ce6e77e407afc243ee9588d",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/digitraffic/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208926,
+    "ast_hash": "dbcfdd7d9f57eea684154eeff82a7117",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/docker-hub/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.520894,
+    "ast_hash": "01107912faaf24d36e00341c0451dfde",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/docs/google-sheets.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208952,
+    "ast_hash": "179673e476f9f384f861e9271fdca8a9",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/duckduckgo/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208967,
+    "ast_hash": "ddd6b18ea7d4e931af6a652b776674dd",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/endoflife-date/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.520898,
+    "ast_hash": "fc0a824408c49fafe58e41f0380d1ff5",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/energi-data-service/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5208993,
+    "ast_hash": "7e9f214c5ac6a50fd95ebe67f7595527",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/entur/scraping.md": {
+    "mtime": 1796958529.6447856,
+    "seen": 1796958606.5209007,
+    "ast_hash": "4bc32d8e9ced7972f4e9eaa19d4e95bd",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/epss/scraping.md": {
+    "mtime": 1796958529.6447856,
+    "seen": 1796958606.5209022,
+    "ast_hash": "df9ca36b754607a9085ee390b54bbbfd",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/european-parliament/scraping.md": {
+    "mtime": 1796958529.6447856,
+    "seen": 1796958606.5209033,
+    "ast_hash": "dcb11f772bba0aa59798706c5d68f50a",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/eurostat/scraping.md": {
+    "mtime": 1796958529.6447856,
+    "seen": 1796958606.5209048,
+    "ast_hash": "787da5a720e04da20344952227911e7b",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/eventbrite/scraping.md": {
+    "mtime": 1796958529.6447856,
+    "seen": 1796958606.5209062,
+    "ast_hash": "dca9103cd1f3a12cad45bff1207bb5c6",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/expedia/api.md": {
+    "mtime": 1796958529.6447856,
+    "seen": 1796958606.5209079,
+    "ast_hash": "8a8a10a16f999454371a39856c56282d",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/expedia/automation.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.520909,
+    "ast_hash": "7f72aa41debd281eb92492de95d22331",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/expedia/flights-search.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.5209103,
+    "ast_hash": "65e0552027b2729d2d55d9fc9df1df32",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/faa-nas-status/scraping.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.5209115,
+    "ast_hash": "f357f709a7251173058f52277378338e",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/fdic-bankfind/scraping.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.5209126,
+    "ast_hash": "9897efc53ee7b8b2a79b1dafa68ee064",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/federal-register/scraping.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.5209136,
+    "ast_hash": "92cf0660124e32104b1171519581fbbe",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/feishu/docx-scraping.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.520915,
+    "ast_hash": "9a7151b1b45b8191aa2fbdae71fc5c90",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/finviz/scraping.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.5209165,
+    "ast_hash": "17dcafed07f04ea9b17ce831d7e5d04c",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/flighthub/flights-search.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.5209184,
+    "ast_hash": "abba482739b21c4048dba203206f8990",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/flightradar24/scraping.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.52092,
+    "ast_hash": "891fc0efb1f33b3ed9c8317bed445152",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/flipkart/shopping.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.5209212,
+    "ast_hash": "f825f96229575e4ed22360dd3f9666d1",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/flyfrontier/checkout.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.5209227,
+    "ast_hash": "ee6aadeacaac420485e32ffc9ac0e4f2",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/fotmob/scraping.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.520924,
+    "ast_hash": "154d01013a0f71ae3ca603edd72ec758",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/framer/editor.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.5209258,
+    "ast_hash": "2cc37434bf9103a895516c2befa733b2",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/frankfurter/scraping.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.520927,
+    "ast_hash": "125d59ab304253b0b39ed28a4fc51a81",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/free-dictionary/scraping.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.520928,
+    "ast_hash": "fb3cd6148fea0f5470afe7c63c5ca5c8",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/frontier/checkout.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.5209296,
+    "ast_hash": "2d43d84a6c8e46a2c118966a4fc0c21c",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/gbif/scraping.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.5209308,
+    "ast_hash": "b8f22db4e4f7d85e905db59e13240968",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/gemini/spark-skills.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.520932,
+    "ast_hash": "2836b31da545d9bdd5907dc724d0957d",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/geo-admin-ch/scraping.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.5209334,
+    "ast_hash": "ebccc6f1a52aab010586d8edbc2463e8",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/geonet/scraping.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.5209346,
+    "ast_hash": "c984052c8f899a5652d4632229edfca6",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/github/repo-actions.md": {
+    "mtime": 1796958529.6459675,
+    "seen": 1796958606.520936,
+    "ast_hash": "2e07577630d48f7d5adf52d5b8a71589",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/github/scraping.md": {
+    "mtime": 1796958529.6479642,
+    "seen": 1796958606.520937,
+    "ast_hash": "82934c31da720d9cf57b7973a48f915b",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/gleif/scraping.md": {
+    "mtime": 1796958529.6479642,
+    "seen": 1796958606.520938,
+    "ast_hash": "10cd9debab2acba5c26b7146e40ac4c2",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/gmail/compose.md": {
+    "mtime": 1796958529.6479642,
+    "seen": 1796958606.5209396,
+    "ast_hash": "2dbf273448537cc45229cc4f9f72e538",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/goodreads/scraping.md": {
+    "mtime": 1796958529.6479642,
+    "seen": 1796958606.520941,
+    "ast_hash": "1060c74acb93cbfebe34476465c1a45c",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/google-maps/scraping.md": {
+    "mtime": 1796958529.6479642,
+    "seen": 1796958606.5209424,
+    "ast_hash": "4d3e7cf58fe566c9c26eff655db8a52d",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/google-patents/scraping.md": {
+    "mtime": 1796958529.6479642,
+    "seen": 1796958606.5209439,
+    "ast_hash": "52c20c19efb688697ace270db3fb1c4c",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/google-play/scraping.md": {
+    "mtime": 1796958529.6479642,
+    "seen": 1796958606.520945,
+    "ast_hash": "b48ce9479629fca13151d3da08fc49b1",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/google-sheets/writing-cells.md": {
+    "mtime": 1796958529.6479642,
+    "seen": 1796958606.5209465,
+    "ast_hash": "12053fb1b3d787418d24b4cc7afe4d2d",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/google-trends/scraping.md": {
+    "mtime": 1796958529.6479642,
+    "seen": 1796958606.5209477,
+    "ast_hash": "a4a7e6d0e9ba025186e5922a0c80444b",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/google/flights-multi-city.md": {
+    "mtime": 1796958529.6479642,
+    "seen": 1796958606.5209494,
+    "ast_hash": "839dea3f4432e0939b3296e761134603",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/grants-gov/scraping.md": {
+    "mtime": 1796958529.6479642,
+    "seen": 1796958606.5209506,
+    "ast_hash": "8c17f3de5c7b3bad8363a05b23b49f4e",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/hackernews/scraping.md": {
+    "mtime": 1796958529.6479642,
+    "seen": 1796958606.5209517,
+    "ast_hash": "264b85ff637776ead62ca8bf2a88b708",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/home-depot/scraping.md": {
+    "mtime": 1796958529.6487856,
+    "seen": 1796958606.520953,
+    "ast_hash": "a7ac4dd2d29554951d7b7931d3929a77",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/hubspot/private-app-webhooks.md": {
+    "mtime": 1796958529.6487856,
+    "seen": 1796958606.520954,
+    "ast_hash": "8d5f875fac6202ff439cec43b533a4e1",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/huggingface/scraping.md": {
+    "mtime": 1796958529.6487856,
+    "seen": 1796958606.5209553,
+    "ast_hash": "f8f93d06a673c248b3c823de1d25e9ff",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/icd-10-cm/scraping.md": {
+    "mtime": 1796958529.6487856,
+    "seen": 1796958606.5209565,
+    "ast_hash": "66ef4bef2497df5e7e894ad9911e1c2b",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/iherb/product-labels.md": {
+    "mtime": 1796958529.6487856,
+    "seen": 1796958606.5209577,
+    "ast_hash": "ffd477fb3686089adac0ef5ee4f38929",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/imdb/scraping.md": {
+    "mtime": 1796958529.6487856,
+    "seen": 1796958606.520959,
+    "ast_hash": "99e62a3bc7f970846db8ffacb547850c",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/itch-io/scraping.md": {
+    "mtime": 1796958529.6487856,
+    "seen": 1796958606.52096,
+    "ast_hash": "28498b4162b0c1e97f915d238568eaed",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/jetblue/checkout.md": {
+    "mtime": 1796958529.6487856,
+    "seen": 1796958606.5209613,
+    "ast_hash": "3635770467769daa8bbab2af92a047bf",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/kmb/scraping.md": {
+    "mtime": 1796958529.6487856,
+    "seen": 1796958606.5209625,
+    "ast_hash": "c5f1f4dc07a536cfe4b7e190465e98b4",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/library-of-congress/scraping.md": {
+    "mtime": 1796958529.6487856,
+    "seen": 1796958606.520964,
+    "ast_hash": "442d06d5756728af1557e4968449caac",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/lichess/scraping.md": {
+    "mtime": 1796958529.6487856,
+    "seen": 1796958606.5209649,
+    "ast_hash": "1d61fc61d41a91169f669e9e55990012",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/loom/folder-enumeration.md": {
+    "mtime": 1796958529.6487856,
+    "seen": 1796958606.520966,
+    "ast_hash": "9cd2355b90e9d02317874c8c4e06fd57",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/loom/read-recording.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.5209672,
+    "ast_hash": "7fac095a3f5063a7b35a0a4e381ff992",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/lulu/account-currency.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.5209684,
+    "ast_hash": "85832afb2151f93dd3aa6cf8f69d4008",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/macrostrat/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.5209694,
+    "ast_hash": "bd75dde351f4de76f0d0bfae49906921",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/manus/tasks.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.5209708,
+    "ast_hash": "41aab46d9371a82bd51bb9203931cc3e",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/medlineplus/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.5209737,
+    "ast_hash": "b54dc0ecce713bce9e1f345181f6a351",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/mercari/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.5209749,
+    "ast_hash": "dc3896cb15fe237cd670d5fcc61c7513",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/mermaid/render.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.5209758,
+    "ast_hash": "4ca45ee0ab78c969c0be1e16de291f5b",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/met-museum/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.5209768,
+    "ast_hash": "84fb1b0814757385ce30490053dda7c2",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/microsoft-365/domain-setup.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.520978,
+    "ast_hash": "f774a6b74083620d6eae6b410a4585b7",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/musicbrainz/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.520979,
+    "ast_hash": "311dab4c895e7a992f2873ce0082cd8e",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/namecheap/advanced-dns.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.5209801,
+    "ast_hash": "49d07cbfb3c5ab043a21eda0ec847ff2",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/nasa/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.5209816,
+    "ast_hash": "dbae5c1ff713c6d41d2121ee77754e3c",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/nhtsa/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.5209825,
+    "ast_hash": "2348354e9558c2664177cd54f342eb04",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/noaa-space-weather/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.5209837,
+    "ast_hash": "504be13549e1d54b02cdd0062df5018c",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/noaa/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.520985,
+    "ast_hash": "e52af050dba5acb6fb0c14897d710d4c",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/nobel-prize/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.520986,
+    "ast_hash": "7d7c6dff27054711b0fb8c2162c59c8e",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/npi-registry/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.520987,
+    "ast_hash": "2e849da834a320b35bfd4c2d2f59b21b",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/nvd/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.5209882,
+    "ast_hash": "d1f103284cce5abf3f172655b8cc9d7d",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/nyc-open-data/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.5209892,
+    "ast_hash": "fd7c7a97b1d38399085d979ce598834c",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/ods/fact-sheets.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.52099,
+    "ast_hash": "992a9a7c16a4790a127c5450dfb8b53f",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/oecd/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.5209913,
+    "ast_hash": "60529846bc43f4b709836786f12af4a1",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/open-library/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.520992,
+    "ast_hash": "27a7ca1faf7852f919ca497228693ece",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/open-trivia/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.520993,
+    "ast_hash": "d72036ffb8bd4e40b391644414d867d2",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/openfda/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.5209942,
+    "ast_hash": "b0d8ce11525e06bb21956dded801a38d",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/openfema/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.5209954,
+    "ast_hash": "a79dcfab305f5cfb7b7e5926dd8f4beb",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/openstreetmap/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.5209963,
+    "ast_hash": "4248adb2f47bd7f892e2305c782471a1",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/osv/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.520997,
+    "ast_hash": "1e6c7deba2e13350d3d1900cf556d698",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/ourworldindata/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.520998,
+    "ast_hash": "3f6f3d4e85ea35cfaa636740af47f4de",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/outlook/webmail-compose.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.520999,
+    "ast_hash": "49b7cead0b150e8b6e1297fcc66b57c1",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/package-registries/npm-pypi.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.521,
+    "ast_hash": "0abd8e84689f8ce9c187856515dad28d",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/partsouq/vin-lookup.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.5210006,
+    "ast_hash": "2e31510a596c53bb3fd05037b784a048",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/pegelonline/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.5210018,
+    "ast_hash": "6d11337d4db787d4ecfb21d6737f8f79",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/perplexity/computer.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.5210028,
+    "ast_hash": "9d5ddd20d9091e7007e3fbc6bfed2139",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/pokeapi/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.5210037,
+    "ast_hash": "3341a21b96653100e01583c7ec29575b",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/police-uk/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.521005,
+    "ast_hash": "bb523cecf01714e6b723734083ee1adb",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/polymarket/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.5210059,
+    "ast_hash": "50c30f54cf45a6674d9aea9548a24140",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/poshmark/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.521007,
+    "ast_hash": "d0d8afcb137018830fa725a94f60b8d8",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/producthunt/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.521008,
+    "ast_hash": "8f8f6b67b3de8ad55a4cfd5b2fa66821",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/pubmed/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.5210092,
+    "ast_hash": "b300969dc785285a8f3d2e8115cb5f37",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/qbo/report-export.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.5210102,
+    "ast_hash": "6d771e6a747699e366d016969177a3cb",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/reddit/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.521011,
+    "ast_hash": "e0fe69f2626ce4b11318838871066034",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/redfin/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.5210123,
+    "ast_hash": "aea23b5623e7042306d2f88ad0977ad4",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/rest-countries/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.521013,
+    "ast_hash": "e41a3c6e162754e5095368a7c47ad43c",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/rightmove/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.521014,
+    "ast_hash": "d271c44441c0093744164307d312aed4",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/rubygems/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.521015,
+    "ast_hash": "fd038454ba0efee0b502a425787e7dd2",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/rxnorm/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.521016,
+    "ast_hash": "d9485fc32715a1a1cdfd81dd7a781e47",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/scryfall/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.521017,
+    "ast_hash": "3194615364e6f787e34042d42b53a172",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/sec-edgar/scraping.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.521018,
+    "ast_hash": "fd45bfb616a500b27c07d6720cef8eca",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/shopify-admin/README.md": {
+    "mtime": 1796958529.6527855,
+    "seen": 1796958606.5210192,
+    "ast_hash": "2c4d4ef15303646be8a5cf87b4ff5bcd",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/shopify-admin/embedded-apps.md": {
+    "mtime": 1796958529.65552,
+    "seen": 1796958606.52102,
+    "ast_hash": "4cce0bc75ba3e60189caa3b2d1c0c476",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/shopify-admin/forms-app.md": {
+    "mtime": 1796958529.65552,
+    "seen": 1796958606.521021,
+    "ast_hash": "831114096ebb0227769e982ffc7103d3",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/shopify-admin/knowledge-base.md": {
+    "mtime": 1796958529.65552,
+    "seen": 1796958606.5210223,
+    "ast_hash": "195e4d4d27bac787c37ecb5c264371d9",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/shopify-admin/polaris-inputs.md": {
+    "mtime": 1796958529.65552,
+    "seen": 1796958606.5210233,
+    "ast_hash": "c319000140c049325ba76fa8b7f43fae",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/shopify-storefronts/scraping.md": {
+    "mtime": 1796958529.65552,
+    "seen": 1796958606.5210245,
+    "ast_hash": "39d5521f59245ff8c48f419991c40586",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/slack/files.md": {
+    "mtime": 1796958529.65552,
+    "seen": 1796958606.5210254,
+    "ast_hash": "4d5502f7b73389fa1db7f605aedc5956",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/sleeper/scraping.md": {
+    "mtime": 1796958529.65552,
+    "seen": 1796958606.5210266,
+    "ast_hash": "b1235dcd912a1d5a9a30488c801f9efc",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/smartlead/mailbox-warmup.md": {
+    "mtime": 1796958529.65552,
+    "seen": 1796958606.5210273,
+    "ast_hash": "fcc8b3bec7bb24a8f5c2ece2fc589dd7",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/smhi/scraping.md": {
+    "mtime": 1796958529.65552,
+    "seen": 1796958606.5210283,
+    "ast_hash": "1e51f04bbcffef1b3bb47e6282692542",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/sofascore/scraping.md": {
+    "mtime": 1796958529.65552,
+    "seen": 1796958606.52103,
+    "ast_hash": "df1b5b63efe85bf5463f197404cb3749",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/statistics-denmark/scraping.md": {
+    "mtime": 1796958529.65552,
+    "seen": 1796958606.521031,
+    "ast_hash": "0d72919012d4b810b7f6617d84ce69f1",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/statistics-norway/scraping.md": {
+    "mtime": 1796958529.65552,
+    "seen": 1796958606.5210319,
+    "ast_hash": "2d335194e7c77ef4bfdd0503848f1b2d",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/statistics-sweden/scraping.md": {
+    "mtime": 1796958529.65552,
+    "seen": 1796958606.5210328,
+    "ast_hash": "5b6f6ad96ca7e27b3c3033f853c9a31d",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/steam/scraping.md": {
+    "mtime": 1796958529.6567857,
+    "seen": 1796958606.5210335,
+    "ast_hash": "df49a9695cfabfd4667ff6c1232ca883",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/stripe/account-sandboxes.md": {
+    "mtime": 1796958529.6567857,
+    "seen": 1796958606.5210345,
+    "ast_hash": "b0ac9cc28e13cfe540ccca6e5997d7ab",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/substack/scraping.md": {
+    "mtime": 1796958529.6567857,
+    "seen": 1796958606.5210354,
+    "ast_hash": "762c8e7b33ef80f388c3d32704afd78d",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/supabase/dashboard.md": {
+    "mtime": 1796958529.6567857,
+    "seen": 1796958606.521062,
+    "ast_hash": "8bea1eb939a8788fd84b1953c5e8a70f",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/swapi/scraping.md": {
+    "mtime": 1796958529.6567857,
+    "seen": 1796958606.5210967,
+    "ast_hash": "0581b643175276b6d3d68a25d0bd7cf6",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/swiss-transport/scraping.md": {
+    "mtime": 1796958529.6567857,
+    "seen": 1796958606.5210998,
+    "ast_hash": "cd6df20ce80044d59219381d41c24ae1",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/tasksquad-ai/agents.md": {
+    "mtime": 1796958529.6567857,
+    "seen": 1796958606.5211017,
+    "ast_hash": "84ce6ca1971476634dd059f17c997ab7",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/tasksquad-ai/auth.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.5211034,
+    "ast_hash": "94e7b0ac56c60ec9bf8f57b37e8741b7",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/tasksquad-ai/tasks.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.5211046,
+    "ast_hash": "00e714e2dbeff2a77b2ff4dd64c5dbe7",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/tcgplayer/scraping.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.521106,
+    "ast_hash": "42a8bc3404ab97da9f495fcc3140466f",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/ted-tenders/scraping.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.5211074,
+    "ast_hash": "7577ddb82888132725573aa5a3a84c3d",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/tfl/scraping.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.5211086,
+    "ast_hash": "5fe4054c43862e590df5e84b74667821",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/thetechgeeks/pricing.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.5211103,
+    "ast_hash": "12631be9ed0f0e0cbbc928c1ae59efce",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/thorne/product-labels.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.5211115,
+    "ast_hash": "f728f2ef6f58d5ba12cebbdc46b958a0",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/ticketmaster/scraping.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.5211132,
+    "ast_hash": "beb5439bdae97c0d11d75cd9631f57a0",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/treasury-fiscal-data/scraping.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.5211143,
+    "ast_hash": "85f7ac3ecb6f98114d2457ae0176f4eb",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/trello/boards-and-lists.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.5211155,
+    "ast_hash": "0feb19d591557e2d3b5a5f41fa10286d",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/trulia/scraping.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.5211167,
+    "ast_hash": "4919a38688009c276b7b3cba227acccc",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/tvmaze/scraping.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.5211184,
+    "ast_hash": "585604352ec08b4e9ede6d5c936ff277",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/twitch/scraping.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.5211196,
+    "ast_hash": "f158f3dab8f7c4d4756a74fead56416f",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/uniprot/scraping.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.5211205,
+    "ast_hash": "337278483a79e6b04c34388184e50056",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/upwork/scraping.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.5211215,
+    "ast_hash": "83dc281d065bee93f9ad6ff7da645aa3",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/usgs-earthquake/scraping.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.521123,
+    "ast_hash": "1fe4b3a5f5df82aa80bb060184ebdd55",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/usgs-elevation/scraping.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.5211272,
+    "ast_hash": "713a8b6239ca9a8390a150e753eeea61",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/vercel/archive-and-audit.md": {
+    "mtime": 1796958529.6576657,
+    "seen": 1796958606.5211284,
+    "ast_hash": "a56b34d511b5c2ec36ce589ffdcbf39e",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/vercel/observability.md": {
+    "mtime": 1796958529.659537,
+    "seen": 1796958606.5211298,
+    "ast_hash": "d6e182ec6e8ca4ba2a2d7c9384cce153",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/vercel/vercel.md": {
+    "mtime": 1796958529.659537,
+    "seen": 1796958606.5211308,
+    "ast_hash": "8bf371103079bd1bf1cdd353d949a56b",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/wayback-machine/scraping.md": {
+    "mtime": 1796958529.659537,
+    "seen": 1796958606.521132,
+    "ast_hash": "0d773de2e745403a2c8569c422516c72",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/weather/scraping.md": {
+    "mtime": 1796958529.659537,
+    "seen": 1796958606.5211334,
+    "ast_hash": "6549fa88fc5c16fec058717def4d1ff5",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/wehotel/hotels.md": {
+    "mtime": 1796958529.659537,
+    "seen": 1796958606.5211346,
+    "ast_hash": "5d2a69292409c85ff2d02ca61b801cc3",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/wellfound/scraping.md": {
+    "mtime": 1796958529.659537,
+    "seen": 1796958606.5211356,
+    "ast_hash": "894f539b4ef64d145ae7964df19c0ed1",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/weread/read.md": {
+    "mtime": 1796958529.659537,
+    "seen": 1796958606.5211372,
+    "ast_hash": "9b5e8d15b2d3ba10f753cd2b001133a5",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/wikidata/scraping.md": {
+    "mtime": 1796958529.659537,
+    "seen": 1796958606.5211384,
+    "ast_hash": "73b6a6297225bd27469fc8481af675df",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/wikipedia/scraping.md": {
+    "mtime": 1796958529.659537,
+    "seen": 1796958606.5211396,
+    "ast_hash": "49e40446e239258fffc8e4f964093644",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/world-bank/scraping.md": {
+    "mtime": 1796958529.659537,
+    "seen": 1796958606.521141,
+    "ast_hash": "a28afcdb636478adc61cfa95c477bc56",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/worms/scraping.md": {
+    "mtime": 1796958529.659537,
+    "seen": 1796958606.521142,
+    "ast_hash": "0cc045ed14e992b6ada493472258bf7c",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/x/article-source-recovery.md": {
+    "mtime": 1796958529.659537,
+    "seen": 1796958606.5211432,
+    "ast_hash": "fac1c8499040da4de566c40cd12c6e5c",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/x/posting.md": {
+    "mtime": 1796958529.6606238,
+    "seen": 1796958606.5211444,
+    "ast_hash": "f2812660396213ae87d274085d519cd6",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/xiaohongshu/scraping.md": {
+    "mtime": 1796958529.6606238,
+    "seen": 1796958606.5211453,
+    "ast_hash": "28e5e5554ac0959c05ea2877f989a29e",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/youtube/playback.md": {
+    "mtime": 1796958529.6606238,
+    "seen": 1796958606.5211465,
+    "ast_hash": "e2d88a151a11a4192e7ffcf4ed394743",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/youtube/scraping.md": {
+    "mtime": 1796958529.6607513,
+    "seen": 1796958606.5211477,
+    "ast_hash": "4d3691aa3a1ee720506f859d6eed5f65",
+    "semantic_hash": ""
+  },
+  "docs/MCP.md": {
+    "mtime": 1796958529.6607513,
+    "seen": 1796958606.521149,
+    "ast_hash": "03dfa83830c3eec182f0d029aeb7fca2",
+    "semantic_hash": ""
+  },
+  "docs/snap-linux-headless.md": {
+    "mtime": 1796958529.6647856,
+    "seen": 1796958606.5211499,
+    "ast_hash": "9a3dae5da5a4b3de2d92510412a50555",
+    "semantic_hash": ""
+  },
+  "install.md": {
+    "mtime": 1796958529.6647856,
+    "seen": 1796958606.5211513,
+    "ast_hash": "6983122fa358a381bf55ac25c317bd14",
+    "semantic_hash": ""
+  },
+  "interaction-skills/connection.md": {
+    "mtime": 1796958529.6647856,
+    "seen": 1796958606.5211523,
+    "ast_hash": "4499beff02b8bd79b1a4d027007755c0",
+    "semantic_hash": ""
+  },
+  "interaction-skills/cookies.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211532,
+    "ast_hash": "812ca7b33911a1fdbb5e92449e0efc24",
+    "semantic_hash": ""
+  },
+  "interaction-skills/cross-origin-iframes.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211546,
+    "ast_hash": "351fb6b151f23431ec9ac34a6fed1e77",
+    "semantic_hash": ""
+  },
+  "interaction-skills/dialogs.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211558,
+    "ast_hash": "58b51f2e27d912eb43bede55a3f93fbe",
+    "semantic_hash": ""
+  },
+  "interaction-skills/downloads.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.521157,
+    "ast_hash": "50976a26633d7ca3a9919aa69daf3cab",
+    "semantic_hash": ""
+  },
+  "interaction-skills/drag-and-drop.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211585,
+    "ast_hash": "a7644e1d22c00fad13d8054dd671554d",
+    "semantic_hash": ""
+  },
+  "interaction-skills/dropdowns.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211596,
+    "ast_hash": "23469c78d78787950ed1537ce2addb32",
+    "semantic_hash": ""
+  },
+  "interaction-skills/iframes.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211606,
+    "ast_hash": "cb24f4e08c6579bebddcaccb0923ce63",
+    "semantic_hash": ""
+  },
+  "interaction-skills/local-chrome.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211618,
+    "ast_hash": "a08b6c9577831e6ffac85eb836c484bd",
+    "semantic_hash": ""
+  },
+  "interaction-skills/make-video.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.521163,
+    "ast_hash": "db03984bbefd94fb64e21464de524d6c",
+    "semantic_hash": ""
+  },
+  "interaction-skills/network-requests.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211642,
+    "ast_hash": "36e4475582e010b7a0e65362ede01f8d",
+    "semantic_hash": ""
+  },
+  "interaction-skills/print-as-pdf.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211656,
+    "ast_hash": "cb9d244ea8eb44a7cb4242da21888b45",
+    "semantic_hash": ""
+  },
+  "interaction-skills/profile-sync.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211668,
+    "ast_hash": "9569e817e2c68cb88050ce7446c1d124",
+    "semantic_hash": ""
+  },
+  "interaction-skills/recordings.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211682,
+    "ast_hash": "74948da12f21de2835e4baeb8ae3c972",
+    "semantic_hash": ""
+  },
+  "interaction-skills/remote-browsers.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211692,
+    "ast_hash": "9535e5044b6265a49ff2efded571fb01",
+    "semantic_hash": ""
+  },
+  "interaction-skills/screenshots.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211704,
+    "ast_hash": "63764120d9e14b43f99040e207272634",
+    "semantic_hash": ""
+  },
+  "interaction-skills/scrolling.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211716,
+    "ast_hash": "9a5675aab73f487029afda6f9e35e7ef",
+    "semantic_hash": ""
+  },
+  "interaction-skills/shadow-dom.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211728,
+    "ast_hash": "d73f934c0de63d8c1dfb96d77d6e2716",
+    "semantic_hash": ""
+  },
+  "interaction-skills/tabs.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211737,
+    "ast_hash": "cbb1257a9e063e42faa1f7bcf310a979",
+    "semantic_hash": ""
+  },
+  "interaction-skills/uploads.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.5211751,
+    "ast_hash": "5227d0e936d66e618ff4627d53a4f984",
+    "semantic_hash": ""
+  },
+  "interaction-skills/viewport.md": {
+    "mtime": 1796958529.6675265,
+    "seen": 1796958606.521176,
+    "ast_hash": "531351827c70b866f230f19638f3017f",
+    "semantic_hash": ""
+  },
+  "skills/browser-harness/SKILL.md": {
+    "mtime": 1796958529.6390169,
+    "seen": 1796958606.5211775,
+    "ast_hash": "9b95cc5671c7bc64ab11fa407d9d1789",
+    "semantic_hash": ""
+  },
+  "skills/browser-harness/references/install.md": {
+    "mtime": 1796958529.6679456,
+    "seen": 1796958606.521179,
+    "ast_hash": "e0b676dfc2dde229571dfecba741715f",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/SKILL.md": {
+    "mtime": 1796958529.6390169,
+    "seen": 1796958606.52118,
+    "ast_hash": "9b95cc5671c7bc64ab11fa407d9d1789",
+    "semantic_hash": ""
+  },
+  "src/browser_harness/video-template.html": {
+    "mtime": 1796958529.6687856,
+    "seen": 1796958606.521181,
+    "ast_hash": "68e964a900c5ef8fca9c2b926b7626b1",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/arxiv-bulk/scraping.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.5211823,
+    "ast_hash": "649c9984413975f4a663091751270792",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/arxiv/scraping.md": {
+    "mtime": 1796958529.6396904,
+    "seen": 1796958606.5211837,
+    "ast_hash": "162814c6c297670684a3adc2985eb79e",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/crossref/scraping.md": {
+    "mtime": 1796958529.6409495,
+    "seen": 1796958606.5211847,
+    "ast_hash": "c4adf6969483c0dd08d178227ad3d5fa",
+    "semantic_hash": ""
+  },
+  "agent-workspace/domain-skills/openalex/scraping.md": {
+    "mtime": 1796958529.6504397,
+    "seen": 1796958606.521186,
+    "ast_hash": "4c96763c243b52603f3b3e3a904b5e2d",
+    "semantic_hash": ""
+  },
+  "docs/allow-remote-debugging.png": {
+    "mtime": 1796958529.6608794,
+    "seen": 1796958606.521187,
+    "ast_hash": "495a641679af68bdf1eb2a4edb201c83",
+    "semantic_hash": ""
+  },
+  "docs/download-latest-20-x-videos.gif": {
+    "mtime": 1796958529.6647856,
+    "seen": 1796958606.521188,
+    "ast_hash": "9d6bbd70b0e20eaf0a09dc0464464340",
+    "semantic_hash": ""
+  },
+  "docs/setup-remote-debugging.png": {
+    "mtime": 1796958529.6647856,
+    "seen": 1796958606.5211895,
+    "ast_hash": "680e0e05550d01cab833f069095e6458",
+    "semantic_hash": ""
+  }
+}
